@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:10:36.606Z",
+  "updatedAt": "2027-01-01T09:39:28.030Z",
   "habits": [
     {
       "key": "workout",
@@ -741,6 +741,17 @@
     },
     {
       "date": "2026-12-31",
+      "workout": false,
+      "nutrition": false,
+      "miracleMorning": false,
+      "workBusiness": false,
+      "workFocused": false,
+      "highAgency": false,
+      "screenTime": false,
+      "read": false
+    },
+    {
+      "date": "2027-01-01",
       "workout": false,
       "nutrition": false,
       "miracleMorning": false,
